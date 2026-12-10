@@ -3107,6 +3107,20 @@
             "AQI+": 38,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-10",
+            "Time": "02:00:00",
+            "PM2.5 ug/m3": 67,
+            "Temp F": 35.0,
+            "Humidity": 82.1,
+            "Ozone ug/m3": 0.8,
+            "NO2 ug/m3": 20.6,
+            "SO2 ug/m3": "",
+            "CO ug/m3": "",
+            "AQI+": 67,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": ""
         }
     ],
     "Philadelphia, PA": [
@@ -6215,6 +6229,20 @@
             "SO2 ug/m3": 1.5,
             "CO ug/m3": 2.3,
             "AQI+": 66,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-10",
+            "Time": "03:00:00",
+            "PM2.5 ug/m3": 69,
+            "Temp F": 41.9,
+            "Humidity": 75.9,
+            "Ozone ug/m3": 1.6,
+            "NO2 ug/m3": 26.9,
+            "SO2 ug/m3": 1.5,
+            "CO ug/m3": 8.9,
+            "AQI+": 69,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": ""
         }
@@ -9327,6 +9355,20 @@
             "AQI+": 29,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-09",
+            "Time": "22:00:00",
+            "PM2.5 ug/m3": 32,
+            "Temp F": 43.9,
+            "Humidity": 52,
+            "Ozone ug/m3": 1.6,
+            "NO2 ug/m3": 3.6,
+            "SO2 ug/m3": "",
+            "CO ug/m3": 7.6,
+            "AQI+": 32,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": ""
         }
     ],
     "New York City, NY": [
@@ -12435,6 +12477,20 @@
             "SO2 ug/m3": "",
             "CO ug/m3": "",
             "AQI+": 48,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-10",
+            "Time": "01:00:00",
+            "PM2.5 ug/m3": 33,
+            "Temp F": 43.9,
+            "Humidity": 66,
+            "Ozone ug/m3": "",
+            "NO2 ug/m3": "",
+            "SO2 ug/m3": "",
+            "CO ug/m3": "",
+            "AQI+": 33,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": ""
         }
@@ -15547,6 +15603,20 @@
             "AQI+": 31,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": 18
+        },
+        {
+            "Date": "2026-12-10",
+            "Time": "02:00:00",
+            "PM2.5 ug/m3": 35,
+            "Temp F": 29.0,
+            "Humidity": 93,
+            "Ozone ug/m3": 0.8,
+            "NO2 ug/m3": "",
+            "SO2 ug/m3": 1,
+            "CO ug/m3": "",
+            "AQI+": 35,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": 13
         }
     ],
     "Chicago, IL": [
@@ -18655,6 +18725,20 @@
             "SO2 ug/m3": "",
             "CO ug/m3": "",
             "AQI+": 26,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-10",
+            "Time": "02:00:00",
+            "PM2.5 ug/m3": 47,
+            "Temp F": 0.1,
+            "Humidity": "",
+            "Ozone ug/m3": "",
+            "NO2 ug/m3": "",
+            "SO2 ug/m3": "",
+            "CO ug/m3": "",
+            "AQI+": 47,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": ""
         }
@@ -21767,6 +21851,20 @@
             "AQI+": 145,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": 81
+        },
+        {
+            "Date": "2026-12-10",
+            "Time": "09:00:00",
+            "PM2.5 ug/m3": 157,
+            "Temp F": 73.4,
+            "Humidity": 43,
+            "Ozone ug/m3": 9.9,
+            "NO2 ug/m3": 19,
+            "SO2 ug/m3": "",
+            "CO ug/m3": 0.1,
+            "AQI+": 157,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": 97
         }
     ],
     "Bengaluru, India": [
@@ -24863,6 +24961,20 @@
             "AQI+": 162,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": 75
+        },
+        {
+            "Date": "2026-12-09",
+            "Time": "09:00:00",
+            "PM2.5 ug/m3": 165,
+            "Temp F": 79.0,
+            "Humidity": 43,
+            "Ozone ug/m3": 18,
+            "NO2 ug/m3": 20.3,
+            "SO2 ug/m3": 3.3,
+            "CO ug/m3": 3.8,
+            "AQI+": 165,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": 93
         },
         {
             "Date": "2026-12-09",
@@ -27987,6 +28099,20 @@
             "AQI+": 132,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": 60
+        },
+        {
+            "Date": "2026-12-10",
+            "Time": "07:00:00",
+            "PM2.5 ug/m3": 159,
+            "Temp F": 84.2,
+            "Humidity": 74,
+            "Ozone ug/m3": 3.4,
+            "NO2 ug/m3": 5.2,
+            "SO2 ug/m3": 1.3,
+            "CO ug/m3": 5.7,
+            "AQI+": 159,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": 67
         }
     ]
 }
