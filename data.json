@@ -3583,6 +3583,20 @@
             "AQI+": 34,
             "Pri. Pollutant": "Ozone",
             "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-24",
+            "Time": "12:00:00",
+            "PM2.5 ug/m3": 8,
+            "Temp F": 65.0,
+            "Humidity": 93,
+            "Ozone ug/m3": 24.8,
+            "NO2 ug/m3": 1.6,
+            "SO2 ug/m3": "",
+            "CO ug/m3": "",
+            "AQI+": 25,
+            "Pri. Pollutant": "Ozone",
+            "PM10 ug/m3": ""
         }
     ],
     "Philadelphia, PA": [
@@ -7169,6 +7183,20 @@
             "AQI+": 6,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-24",
+            "Time": "13:00:00",
+            "PM2.5 ug/m3": 22,
+            "Temp F": 66.9,
+            "Humidity": 94,
+            "Ozone ug/m3": 24.1,
+            "NO2 ug/m3": 3.8,
+            "SO2 ug/m3": 1.5,
+            "CO ug/m3": 1.2,
+            "AQI+": 24,
+            "Pri. Pollutant": "Ozone",
+            "PM10 ug/m3": ""
         }
     ],
     "Bronx, NY": [
@@ -10753,6 +10781,20 @@
             "SO2 ug/m3": "",
             "CO ug/m3": 1.8,
             "AQI+": 18,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-24",
+            "Time": "12:00:00",
+            "PM2.5 ug/m3": 19,
+            "Temp F": 61.0,
+            "Humidity": 46.5,
+            "Ozone ug/m3": 35.2,
+            "NO2 ug/m3": 3.6,
+            "SO2 ug/m3": "",
+            "CO ug/m3": 2,
+            "AQI+": 19,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": ""
         }
@@ -14341,6 +14383,20 @@
             "AQI+": 59,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-24",
+            "Time": "12:00:00",
+            "PM2.5 ug/m3": 30,
+            "Temp F": 60.8,
+            "Humidity": 98.7,
+            "Ozone ug/m3": "",
+            "NO2 ug/m3": "",
+            "SO2 ug/m3": "",
+            "CO ug/m3": "",
+            "AQI+": 30,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": ""
         }
     ],
     "Altoona, PA": [
@@ -17925,6 +17981,20 @@
             "SO2 ug/m3": 0.9,
             "CO ug/m3": "",
             "AQI+": 27,
+            "Pri. Pollutant": "Ozone",
+            "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-24",
+            "Time": "12:00:00",
+            "PM2.5 ug/m3": 4,
+            "Temp F": 55.0,
+            "Humidity": 88,
+            "Ozone ug/m3": 22.4,
+            "NO2 ug/m3": "",
+            "SO2 ug/m3": 0.8,
+            "CO ug/m3": "",
+            "AQI+": 22,
             "Pri. Pollutant": "Ozone",
             "PM10 ug/m3": ""
         }
@@ -21513,6 +21583,20 @@
             "AQI+": 12,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": ""
+        },
+        {
+            "Date": "2026-12-24",
+            "Time": "12:00:00",
+            "PM2.5 ug/m3": 13,
+            "Temp F": 0.1,
+            "Humidity": "",
+            "Ozone ug/m3": "",
+            "NO2 ug/m3": "",
+            "SO2 ug/m3": "",
+            "CO ug/m3": "",
+            "AQI+": 13,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": ""
         }
     ],
     "New Delhi, India": [
@@ -25057,6 +25141,20 @@
             "AQI+": 187,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": 142
+        },
+        {
+            "Date": "2026-12-23",
+            "Time": "17:00:00",
+            "PM2.5 ug/m3": 188,
+            "Temp F": 62.6,
+            "Humidity": 88,
+            "Ozone ug/m3": 29,
+            "NO2 ug/m3": 32.3,
+            "SO2 ug/m3": "",
+            "CO ug/m3": "",
+            "AQI+": 188,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": 164
         },
         {
             "Date": "2026-12-23",
@@ -28685,6 +28783,20 @@
             "AQI+": 97,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": 65
+        },
+        {
+            "Date": "2026-12-23",
+            "Time": "17:00:00",
+            "PM2.5 ug/m3": 97,
+            "Temp F": 77.9,
+            "Humidity": 50.7,
+            "Ozone ug/m3": 39.4,
+            "NO2 ug/m3": 8.8,
+            "SO2 ug/m3": 4.3,
+            "CO ug/m3": "",
+            "AQI+": 97,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": 65
         }
     ],
     "Chennai, India": [
@@ -32229,6 +32341,20 @@
             "AQI+": 139,
             "Pri. Pollutant": "PM2.5",
             "PM10 ug/m3": 60
+        },
+        {
+            "Date": "2026-12-23",
+            "Time": "17:00:00",
+            "PM2.5 ug/m3": 121,
+            "Temp F": 78.8,
+            "Humidity": 78,
+            "Ozone ug/m3": 2.1,
+            "NO2 ug/m3": 5,
+            "SO2 ug/m3": 0.8,
+            "CO ug/m3": "",
+            "AQI+": 121,
+            "Pri. Pollutant": "PM2.5",
+            "PM10 ug/m3": 53
         },
         {
             "Date": "2026-12-23",
